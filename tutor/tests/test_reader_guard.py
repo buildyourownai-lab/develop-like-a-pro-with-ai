@@ -23,13 +23,18 @@ def prep_prompts():
     return re.findall(r'~~~prompt\n(.*?)\n~~~', text, re.S)
 
 
+def local_check_prompt():
+    text = (ROOT / 'chapters/ch01/local-check.md').read_text(encoding='utf-8')
+    return re.fullmatch(r'[^~]+~~~prompt\n(.*?)\n~~~\s*', text, re.S)[1]
+
+
 class ReaderWording(unittest.TestCase):
     def test_setup_requests_have_no_technical_options_or_status_wording(self):
         prompts = prep_prompts()
-        self.assertGreaterEqual(len(prompts), 8)
-        for index in (4, 7):  # P-PREP-05 (single MCP), P-PREP-08 (local support)
-            self.assertIsNone(TECH.search(prompts[index]), f'technical option in prompt {index + 1}')
-            self.assertIsNone(BANNED.search(prompts[index]), f'status wording in prompt {index + 1}')
+        self.assertEqual(len(prompts), 5)
+        for identifier, prompt in (('P-PREP-05', prompts[4]), ('P-PREP-08', local_check_prompt())):
+            self.assertIsNone(TECH.search(prompt), f'technical option in {identifier}')
+            self.assertIsNone(BANNED.search(prompt), f'status wording in {identifier}')
 
     def test_single_mcp_connection_preserves_scope_and_secrets(self):
         prompt = prep_prompts()[4]
@@ -41,14 +46,14 @@ class ReaderWording(unittest.TestCase):
             self.assertIn(safeguard, prompt)
 
     def test_local_support_checks_integrity_and_requires_approval(self):
-        prompt = prep_prompts()[7]
+        prompt = local_check_prompt()
         for safeguard in ('/develop/mcp#support-files', '파일 검증에 실패하면 실행하지 말고',
                           '내가 승인한 뒤에만', '덮어쓰지 말고',
                           '별도 튜터나 Skill을 설치하지 마', '실제 파일 상태를 다시 점검', '완료로 기록하거나'):
             self.assertIn(safeguard, prompt)
 
     def test_missing_python_does_not_reinstall_or_block_public_lookup(self):
-        connect, support = prep_prompts()[4], prep_prompts()[7]
+        connect, support = prep_prompts()[4], local_check_prompt()
         self.assertIn('Python이 없어도 자료 연결은 확인', connect)
         self.assertIn('없다면 설치를 시작하지 말고', support)
         self.assertIn('공개 자료 조회는 계속', support)
