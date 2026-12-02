@@ -2,7 +2,7 @@
   "schema_version": 1,
   "chapter": 1,
   "project": "movie-report",
-  "manuscript_sha256": "49355f145661a5a1cf553482e219bb7f02829904486ce6e8e2c9f3f1845d6868",
+  "manuscript_sha256": "a2598558fd44ad376d95aabe74cad836601cee204fac6a9a24b336a29bcfd595",
   "entries": [
     {
       "id": "P01-01",
@@ -37,7 +37,7 @@
       "source": "prompts.md",
       "block_index": 3,
       "sha256": "14fdfc4b06b7d0ee01c8a80042561f29883b7db19e0b20cbb5cd0827513a2a75",
-      "title": "필요한 환경도 Claude에게 준비시킵니다",
+      "title": "Python·openpyxl 설치 오류 해결하기",
       "target": "coding-assistant",
       "kind": "conditional",
       "when": "앞의 Python 또는 openpyxl 설치가 실제로 실패했을 때만",
