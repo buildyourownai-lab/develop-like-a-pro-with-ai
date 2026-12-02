@@ -511,29 +511,23 @@
   "author_private_dependencies": false,
   "unchanged_chapters_01_12": {
     "repository": "https://github.com/buildyourownai-lab/develop-like-a-pro-with-ai",
-    "fixed_revision": "adb6e73166c392136d4877457a8ba2ad12bc6b51",
+    "fixed_revision": "cfdd9d0754b6ea4d44ac1d99e1ac702d42b49aa3",
     "contract_template": "tutor/chapters/chNN/chapter.json",
     "prompt_guide_template": "tutor/chapters/chNN/prompt-guide.json",
     "prompts_template": "tutor/chapters/chNN/prompts.md",
     "execution_evidence_inherited": false,
     "worktree_dirty_changes_included": false,
-    "previous_fixed_revision": "64f9e5146964ffdad0f1228b1669e08c8fb25e91",
+    "previous_fixed_revision": "adb6e73166c392136d4877457a8ba2ad12bc6b51",
     "authorized_delta_chapters": [
       1,
-      2,
-      3,
-      4,
-      5,
       6,
-      7,
       8,
       9,
-      10,
       11,
       12
     ],
     "initial_legacy_provenance_revision": "41a346a05922e884073d2d2f37c3011a6a88a6db",
-    "revision_reason": "Pin the approved short addresses to matching print manuscript provenance; only the P11-04 prompt URL changed within chapters 1–12."
+    "revision_reason": "Pin editorial corrections to manuscript provenance; retain all executable prompt bodies and lesson contracts."
   },
   "part_source_mapping": "part-sources.json"
 }
