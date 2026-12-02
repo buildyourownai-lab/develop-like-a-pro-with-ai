@@ -2,9 +2,9 @@
 
 ## 이 장을 시작할 때
 
-[Study AI Lab MCP 연결](https://www.studyailab.com/develop/mcp#connect) 후 개발 AI에게 **“5장 시작해”**라고 요청하세요. 별도 튜터 설치는 필요하지 않습니다. AI가 현재 장·판본·작업 폴더를 확인하고 다음 행동 하나를 안내합니다. 앞 장에서 만든 `movie-report`와 실제 확인 결과를 이어갑니다. 장이 바뀔 때마다 완성 Source를 새로 복사해 시작하지 않습니다.
+[Study AI Lab MCP 연결](https://www.studyailab.com/dev/tutor#connect) 후 개발 AI에게 **“5장 시작해”**라고 요청하세요. 별도 튜터 설치는 필요하지 않습니다. AI가 현재 장·판본·작업 폴더를 확인하고 다음 행동 하나를 안내합니다. 앞 장에서 만든 `movie-report`와 실제 확인 결과를 이어갑니다. 장이 바뀔 때마다 완성 Source를 새로 복사해 시작하지 않습니다.
 
-요청문·힌트 조회는 실행이나 완료 확인과 다릅니다. 실제 작업과 진도는 내 컴퓨터에서 확인하며, 필요한 [로컬 지원 파일](https://www.studyailab.com/develop/mcp#support-files)의 명령 옵션은 AI가 처리합니다. 아래 기존 검증 기록은 새 MCP 경로의 장별 전체 재현 완료를 뜻하지 않습니다.
+요청문·힌트 조회는 실행이나 완료 확인과 다릅니다. 실제 작업과 진도는 내 컴퓨터에서 확인하며, 필요한 [로컬 지원 파일](https://www.studyailab.com/dev/tutor#support-files)의 명령 옵션은 AI가 처리합니다. 아래 기존 검증 기록은 새 MCP 경로의 장별 전체 재현 완료를 뜻하지 않습니다.
 
 ## 이 장에서 만드는 것
 
@@ -36,8 +36,8 @@ Claude가 그 순서를 따릅니다.
 
 ## 검증 결과
 
-[Development Lab의 검증 요약](https://www.studyailab.com/develop/chapters/05#sources)과 [공개 검증 자료](../../verification/chapter-05/)를 확인하세요.
+[Development Lab의 검증 요약](https://www.studyailab.com/dev/05#sources)과 [공개 검증 자료](../../verification/chapter-05/)를 확인하세요.
 
 ## 막혔을 때
 
-[Development Lab의 도움말](https://www.studyailab.com/develop/chapters/05#help)을 확인하세요. 실습 Source는 현재 작업을 보존한 뒤 복구의 마지막 수단으로 사용합니다.
+[Development Lab의 도움말](https://www.studyailab.com/dev/05#help)을 확인하세요. 실습 Source는 현재 작업을 보존한 뒤 복구의 마지막 수단으로 사용합니다.

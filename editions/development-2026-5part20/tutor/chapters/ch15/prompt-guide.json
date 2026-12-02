@@ -2,14 +2,14 @@
   "schema_version": 1,
   "chapter": 15,
   "project": "ai-stock-briefing",
-  "manuscript_sha256": "e685369dbab343a056e48c765cd5c264ed24d4b62f75b2a4d31036a6e073f5fd",
+  "manuscript_sha256": "f0213096512c9a4b3d78d8143ff0635bdf4c6642bef7dc4146b19aee0d0b8d58",
   "entries": [
     {
       "id": "P13-01",
       "source": "prompts.md",
       "block_index": 1,
       "sha256": "63dd425159b94a665053b44d92cd72c0bd4b28f1b7e4d05a765200d97395e2b7",
-      "title": "",
+      "title": "시작 전 확인",
       "target": "coding-assistant",
       "kind": "tutor",
       "when": "현재 장을 시작하거나 다시 이어갈 때",

@@ -1,6 +1,6 @@
 # 8장 · Vercel 계정 연결과 프로젝트 가져오기
 
-[ 8장 실습으로 돌아가기](https://www.studyailab.com/develop/chapters/08) · 이 안내는 해당 장에서 계정·서비스를 준비할 때 사용합니다.
+[ 8장 실습으로 돌아가기](https://www.studyailab.com/dev/08) · 이 안내는 해당 장에서 계정·서비스를 준비할 때 사용합니다.
 
 ## Vercel과 GitHub를 연결합니다
 
@@ -57,4 +57,4 @@ Kakao API에 필요한 Secret을 등록해야 합니다.
 
 ---
 
-준비가 끝나면 [8장 요청문](https://www.studyailab.com/develop/chapters/08#commands)으로 돌아갑니다. 인증값은 책에서 지정한 안전한 입력 위치에 직접 넣고, 실제 연결 결과는 장의 검사로 확인합니다.
+준비가 끝나면 [8장 요청문](https://www.studyailab.com/dev/08#commands)으로 돌아갑니다. 인증값은 책에서 지정한 안전한 입력 위치에 직접 넣고, 실제 연결 결과는 장의 검사로 확인합니다.

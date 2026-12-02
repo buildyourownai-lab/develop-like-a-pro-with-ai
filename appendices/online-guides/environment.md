@@ -18,7 +18,7 @@
 **버전이 더 높다는 이유만으로 호환된다고 단정하지 않습니다.** 공식 지원 조건과
 현재 프로젝트의 검사를 확인합니다.
 
-11장의 모델 선택은 [책 기준판 모델 안내](https://www.studyailab.com/develop/resources/model-guide)를 사용합니다. 과거 예제의 모델 ID와 현재 지원·선택·실제 응답을 구분합니다.
+11장의 모델 선택은 [책 기준판 모델 안내](https://www.studyailab.com/dev/resources/model-guide)를 사용합니다. 과거 예제의 모델 ID와 현재 지원·선택·실제 응답을 구분합니다.
 
 운영체제별 실습 범위는 「이 책을 읽는 법」을 따릅니다. 15장의 Xcode·iPhone Simulator
 실습은 Mac에서 진행합니다.

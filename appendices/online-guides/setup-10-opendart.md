@@ -1,6 +1,6 @@
 # 10장 · OpenDART 인증키 준비
 
-[ 10장 실습으로 돌아가기](https://www.studyailab.com/develop/chapters/10) · 이 안내는 해당 장에서 계정·서비스를 준비할 때 사용합니다.
+[ 10장 실습으로 돌아가기](https://www.studyailab.com/dev/10) · 이 안내는 해당 장에서 계정·서비스를 준비할 때 사용합니다.
 
 ## OpenDART API Key를 준비합니다
 
@@ -82,4 +82,4 @@ Claude는 현재 프로젝트에 API Key를 안전하게 보관할 설정을 만
 
 ------------------------------------------------------------------------
 
-준비가 끝나면 [10장 요청문](https://www.studyailab.com/develop/chapters/10#commands)으로 돌아갑니다. 인증값은 책에서 지정한 안전한 입력 위치에 직접 넣고, 실제 연결 결과는 장의 검사로 확인합니다.
+준비가 끝나면 [10장 요청문](https://www.studyailab.com/dev/10#commands)으로 돌아갑니다. 인증값은 책에서 지정한 안전한 입력 위치에 직접 넣고, 실제 연결 결과는 장의 검사로 확인합니다.

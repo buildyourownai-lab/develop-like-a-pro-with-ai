@@ -64,7 +64,7 @@
 사용해도 같은 네 절을 만들 수 있습니다.
 
 ~~~url
-https://www.studyailab.com/develop/resources/appendix-g
+https://www.studyailab.com/dev/appendix/g
 ~~~
 
 | README 절 | 무엇을 채우나 |

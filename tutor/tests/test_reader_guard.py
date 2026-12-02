@@ -47,7 +47,7 @@ class ReaderWording(unittest.TestCase):
 
     def test_local_support_checks_integrity_and_requires_approval(self):
         prompt = local_check_prompt()
-        for safeguard in ('/develop/mcp#support-files', '파일 검증에 실패하면 실행하지 말고',
+        for safeguard in ('/dev/tutor#support-files', '파일 검증에 실패하면 실행하지 말고',
                           '내가 승인한 뒤에만', '덮어쓰지 말고',
                           '별도 튜터나 Skill을 설치하지 마', '실제 파일 상태를 다시 점검', '완료로 기록하거나'):
             self.assertIn(safeguard, prompt)
@@ -60,8 +60,8 @@ class ReaderWording(unittest.TestCase):
 
     def test_setup_guide_uses_one_product_and_preserves_unverified_boundaries(self):
         text = (TUTOR / 'SETUP.md').read_text(encoding='utf-8')
-        for boundary in ('https://mcp.studyailab.com', '/develop/mcp#connect',
-                         '/develop/mcp#support-files', '개인·조직 전체 설정으로 임의 변경하지',
+        for boundary in ('https://mcp.studyailab.com', '/dev/tutor#connect',
+                         '/dev/tutor#support-files', '개인·조직 전체 설정으로 임의 변경하지',
                          '파일 검증에 실패한 코드를 실행하지', '조회나 미리보기만으로 진도를 저장하지',
                          '이전 진도를 추측하지', '별도 튜터나 필수 Skill을 설치하거나 두 번째 MCP를 등록하지'):
             self.assertIn(boundary, text)

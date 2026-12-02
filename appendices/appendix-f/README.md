@@ -4,6 +4,6 @@
 
 - [도구·서비스 환경](../online-guides/environment.md)
 - [11장 모델 선택](../online-guides/model-guide.md)
-- [업데이트 내역](https://www.studyailab.com/develop/updates)
+- [업데이트 내역](https://www.studyailab.com/dev/updates)
 - [화면이 다를 때 확인할 것](guides/book-detail.md)
 - [튜터에게 화면 차이 질문하기](prompts.md)

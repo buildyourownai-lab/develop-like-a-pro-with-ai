@@ -1,10 +1,10 @@
 # 책 학습 자료와 Study AI Lab MCP
 
-기존 책 튜터의 **장 시작·요청문 안내·단계별 힌트·진도·완료 확인**을 [Study AI Lab MCP](https://www.studyailab.com/develop/mcp#connect) 중심의 한 흐름으로 안내합니다. 독자에게 별도 튜터를 설치하거나 두 번째 MCP·필수 Skill을 등록하도록 요구하지 않습니다.
+기존 책 튜터의 **장 시작·요청문 안내·단계별 힌트·진도·완료 확인**을 [Study AI Lab MCP](https://www.studyailab.com/dev/tutor#connect) 중심의 한 흐름으로 안내합니다. 독자에게 별도 튜터를 설치하거나 두 번째 MCP·필수 Skill을 등록하도록 요구하지 않습니다.
 
 ## 시작과 사용
 
-[개발책 연결 안내](https://www.studyailab.com/develop/mcp#connect)를 따라 개발 AI에 공통 MCP를 연결합니다. 필요한 [로컬 지원 파일](https://www.studyailab.com/develop/mcp#support-files)은 판본을 확인해 받습니다. 다운로드·파일 확인과 Python 명령의 인자는 AI가 안내하고 처리합니다. Python이 아직 없으면 1장 환경 준비를 먼저 진행한 뒤 로컬 지원 검사를 이어갑니다.
+[개발책 연결 안내](https://www.studyailab.com/dev/tutor#connect)를 따라 개발 AI에 공통 MCP를 연결합니다. 필요한 [로컬 지원 파일](https://www.studyailab.com/dev/tutor#support-files)은 판본을 확인해 받습니다. 다운로드·파일 확인과 Python 명령의 인자는 AI가 안내하고 처리합니다. Python이 아직 없으면 1장 환경 준비를 먼저 진행한 뒤 로컬 지원 검사를 이어갑니다.
 
 **“이번 장 시작해 / 다음 요청문 보여줘 / 힌트 줘 / 현재 진도 알려줘 / 장 완료 확인해줘”**라고 요청하세요. AI는 장·판본·실제 작업 폴더와 앞 단계 조건을 확인합니다. 요청문을 보여주거나 힌트를 읽는 것만으로 파일·진도는 바뀌지 않습니다. 실행은 승인된 범위에서 진행하며, 다른 서비스의 입력창이나 사람이 확인할 부분은 구분해 안내합니다. 조건부 복구 요청문을 쓰려고 정상 상태를 일부러 실패시키지 않습니다.
 
@@ -31,6 +31,6 @@
 
 ## 확인한 범위와 미완료
 
-새 통합 경로의 실제 MCP 연결과 첫 행동 안내는 Codex CLI에서 확인했습니다. 로컬 프로그램 테스트와 실제 원격 응답 조립 검사는 별도의 근거입니다. Claude Desktop Code 탭, Windows 실제 동작, 장별 전체 실습·외부 계정/API 성공은 아직 완료로 표시하지 않습니다. 최신 지원 상태와 연결법은 [공식 안내](https://www.studyailab.com/develop/mcp)에서 확인합니다.
+새 통합 경로의 실제 MCP 연결과 첫 행동 안내는 Codex CLI에서 확인했습니다. 로컬 프로그램 테스트와 실제 원격 응답 조립 검사는 별도의 근거입니다. Claude Desktop Code 탭, Windows 실제 동작, 장별 전체 실습·외부 계정/API 성공은 아직 완료로 표시하지 않습니다. 최신 지원 상태와 연결법은 [공식 안내](https://www.studyailab.com/dev/tutor)에서 확인합니다.
 
 새 지원 파일을 받으면 manifest의 책·판본·revision·해시를 먼저 확인합니다. 기존 사용자 지침·실습 파일·진도를 자동으로 덮어쓰거나 옛 설치 파일을 일괄 삭제하지 않습니다. 이전 설치를 사용 중이라면 현재 상태를 보존하고 실제 사용 파일을 확인한 뒤 필요한 변경만 안내받으세요.

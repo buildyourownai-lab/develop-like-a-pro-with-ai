@@ -2,14 +2,14 @@
   "schema_version": 1,
   "chapter": 18,
   "project": "ai-shorts-maker",
-  "manuscript_sha256": "fdc76a6a31c4ecc61d0fe39bdcb39040e108fcdf8647b81f5eef237182d0d227",
+  "manuscript_sha256": "81f7c9f49708971d1d97fe4e1998d73e75c2682e1bfe430958c5df7c52598026",
   "entries": [
     {
       "id": "P16-01",
       "source": "prompts.md",
       "block_index": 1,
       "sha256": "1f2e152b831424e840c6f07c638e9c3fa0d3b4ca63099e16d20eac8485ea7cb3",
-      "title": "",
+      "title": "시작 전 확인",
       "target": "coding-assistant",
       "kind": "tutor",
       "when": "시작 전 확인 단계에서 앞 단계의 실제 결과를 확인한 뒤",

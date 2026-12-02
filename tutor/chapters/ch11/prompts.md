@@ -38,7 +38,7 @@ Gemini에는 우리가 금융위원회와 OpenDART에서 확인한 자료만 제
 인터넷에서 다른 내용을 추가로 찾아서 섞지 않게 해줘.
 
 Development Lab의 이 책 기준판·11장 모델 안내를 확인해줘.
-https://www.studyailab.com/develop/resources/model-guide
+https://www.studyailab.com/dev/resources/model-guide
 이번 기준판의 모델 ID는 `gemini-3.5-flash-lite`야. 이 ID를 사용하고
 현재 공식 지원·내 계정의 이용 조건·비용·호출 한도를 확인해줘.
 확인할 수 없는 조건은 미확인으로 알려줘. 다른 모델을 추측해 대체하지 마.

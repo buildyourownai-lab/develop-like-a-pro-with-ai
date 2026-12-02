@@ -7,7 +7,7 @@
 갱신일도 함께 확인합니다.
 
 ~~~url
-https://www.studyailab.com/develop/updates
+https://www.studyailab.com/dev/updates
 ~~~
 
 ## 출간 검증 기준일과 실행 환경
@@ -28,7 +28,7 @@ https://www.studyailab.com/develop/updates
 **버전이 더 높다는 이유만으로 호환된다고 단정하지 않습니다.** 공식 지원 조건과
 현재 프로젝트의 검사를 확인합니다.
 
-모델 ID와 선택 절차는 [11장 모델 안내](https://www.studyailab.com/develop/resources/model-guide)에서 확인합니다. 과거 예제 기준과 현재 지원·선택·실제 호출 결과를 구분합니다.
+모델 ID와 선택 절차는 [11장 모델 안내](https://www.studyailab.com/dev/resources/model-guide)에서 확인합니다. 과거 예제 기준과 현재 지원·선택·실제 호출 결과를 구분합니다.
 
 운영체제별 실습 범위는 「이 책을 읽는 법」을 따릅니다. 15장의 Xcode·iPhone Simulator
 실습은 Mac에서 진행합니다.

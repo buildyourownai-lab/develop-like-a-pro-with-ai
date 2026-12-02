@@ -7,31 +7,31 @@
 
 # 프로처럼 AI로 코딩 없이 개발하기 · 공식 실습 자료
 
-코딩 경험이 없어도 AI와 함께 아이디어를 기획하고, 직접 쓸 수 있는 서비스로 만드는 과정을 배웁니다.  
+코딩 경험이 없어도 AI와 함께 아이디어를 기획하고, 직접 쓸 수 있는 서비스로 만드는 과정을 배웁니다.
 이 저장소는 책의 **6가지 프로젝트·22장 실습**에 연결된 요청문 원본, 비교·복구용 소스 코드, Study AI Lab MCP가 사용하는 학습 자료와 검증 기록을 제공합니다.
 
-영화 흥행 보고서에서 시작해 아파트 찾기, 주식 브리핑과 모바일 앱, YouTube 영상과 댓글 관리, AI 기능 구현으로 이어집니다.  
+영화 흥행 보고서에서 시작해 아파트 찾기, 주식 브리핑과 모바일 앱, YouTube 영상과 댓글 관리, AI 기능 구현으로 이어집니다.
 직접 만든 결과를 확인하고 오류를 고치며 개선하는 방법을 익힙니다.
 
 실습 전체가 무료인 것은 아닙니다. Claude Code를 사용할 수 있는 요금제와 별도로, 16장의 Kling 제작에는 유료 이용과 생성 크레딧이 필요합니다. 외부 API의 비용과 한도는 필요한 장에서 현재 조건을 확인합니다.
 
 ## 여기서 시작하세요
 
-[![Study AI Lab 공식 홈페이지](https://img.shields.io/badge/Study_AI_Lab-공식_홈페이지-2A9D8F)](https://www.studyailab.com) [![Development Lab 개발 실습](https://img.shields.io/badge/Development_Lab-개발_실습-D1495B)](https://www.studyailab.com/develop)
+[![Study AI Lab 공식 홈페이지](https://img.shields.io/badge/Study_AI_Lab-공식_홈페이지-2A9D8F)](https://www.studyailab.com) [![Development Lab 개발 실습](https://img.shields.io/badge/Development_Lab-개발_실습-D1495B)](https://www.studyailab.com/dev)
 
-이 책의 실습은 **Development Lab**에서 시작하세요.  
+이 책의 실습은 **Development Lab**에서 시작하세요.
 Study AI Lab에서는 두 책과 실습 공간, 완성한 결과물을 함께 살펴볼 수 있습니다.
 
-**[Study AI Lab MCP 연결 안내](https://www.studyailab.com/develop/mcp#connect)에서 시작하세요.** 기존 튜터의 장 시작·요청문·힌트·완료 확인 기능은 이 하나의 학습 안내로 통합합니다. 별도 튜터 설치나 두 번째 MCP 등록은 필요하지 않습니다.
+**[Study AI Lab MCP 연결 안내](https://www.studyailab.com/dev/tutor#connect)에서 시작하세요.** 기존 튜터의 장 시작·요청문·힌트·완료 확인 기능은 이 하나의 학습 안내로 통합합니다. 별도 튜터 설치나 두 번째 MCP 등록은 필요하지 않습니다.
 
 처음에는 연결한 개발 AI에게 **“1장 시작해”**처럼 장 번호를 알려주세요. 같은 대화에서 현재 장을 확인한 뒤에는 **“이번 장 시작해”**라고 해도 됩니다. **“다음 요청문 보여줘”**, **“현재 진도 알려줘”**, **“힌트 줘”**, **“장 완료 확인해줘”**로 학습을 이어갑니다. AI는 현재 장과 프로젝트 상태를 대조해 필요한 첫 행동 하나를 안내합니다. 요청문을 보여주는 것과 실행하는 것은 구분하며, 내용을 확인한 뒤 “진행해”라고 요청해 이어갑니다. 다른 서비스에 입력할 내용은 그 위치를 알려줍니다.
 
 | 필요한 자료 | 바로가기 |
 |---|---|
-| 준비편과 장별 실습 안내 | [Development Lab](https://www.studyailab.com/develop) |
-| MCP 연결 | [개발책 MCP 연결](https://www.studyailab.com/develop/mcp#connect) |
-| 판본이 고정된 로컬 지원 파일 안내 | [지원 파일](https://www.studyailab.com/develop/mcp#support-files) |
-| 요청문 다시 보기·복사, 설치 안내와 부록 | [자료실](https://www.studyailab.com/develop/resources) |
+| 준비편과 장별 실습 안내 | [Development Lab](https://www.studyailab.com/dev) |
+| MCP 연결 | [개발책 MCP 연결](https://www.studyailab.com/dev/tutor#connect) |
+| 판본이 고정된 로컬 지원 파일 안내 | [지원 파일](https://www.studyailab.com/dev/tutor#support-files) |
+| 요청문 다시 보기·복사, 설치 안내와 부록 | [자료실](https://www.studyailab.com/dev/resources) |
 | 완성 코드와 요청문 원본 | [장별 폴더](chapters/) |
 | 저자가 확인한 방법과 실행 결과 | [검증 자료](verification/) |
 
@@ -43,8 +43,8 @@ MCP는 공개 자료를 읽습니다. 실제 프로젝트 확인·실행·진도
 
 ### 장별 Source와 요청문 원본
 
-[장별 학습 안내](https://www.studyailab.com/develop/resources)에서 순서와 입력 위치를 확인하세요.  
-[chapters/](chapters/)에는 비교·복구용 완성 Source와 튜터·사이트가 읽는 요청문 원본이 있습니다.  
+[장별 학습 안내](https://www.studyailab.com/dev/resources)에서 순서와 입력 위치를 확인하세요.
+[chapters/](chapters/)에는 비교·복구용 완성 Source와 튜터·사이트가 읽는 요청문 원본이 있습니다.
 장별 README에는 Source·검증 자료로 가는 짧은 길잡이를 둡니다.
 
 | 이름 | 무엇인가 |
@@ -56,8 +56,8 @@ MCP는 공개 자료를 읽습니다. 실제 프로젝트 확인·실행·진도
 
 ### 부록 자료
 
-[appendices/](appendices/)에 책 뒤쪽 부록에서 실제로 손을 움직이는 것을 모았습니다.  
-그대로 붙여 넣는 요청문과 내 저장소에 가져다 쓰는 골격 파일입니다.  
+[appendices/](appendices/)에 책 뒤쪽 부록에서 실제로 손을 움직이는 것을 모았습니다.
+그대로 붙여 넣는 요청문과 내 저장소에 가져다 쓰는 골격 파일입니다.
 폴더 안의 구성은 장별 폴더와 같고, 요청문은 prompts.md에 있습니다.
 
 | 부록 | 무엇을 하나 |
@@ -75,7 +75,7 @@ MCP는 공개 자료를 읽습니다. 실제 프로젝트 확인·실행·진도
 
 아래 날짜·실행 수치는 해당 시점의 기존 프로젝트 검증 기록입니다. 새 MCP 통합 경로·현재 독자 환경·Windows의 재검증 성공을 뜻하지 않습니다.
 
-verification/에는 저자가 실제로 확인한 방법과 결과를 장별로 공개합니다.  
+verification/에는 저자가 실제로 확인한 방법과 결과를 장별로 공개합니다.
 표와 숫자만 두지 않고 여러분이 같은 검증을 직접 돌려보는 방법을 함께 적습니다.
 
 | 장 | 결과물 | 확인 | 최종 확인일 |
@@ -107,7 +107,7 @@ verification/에는 저자가 실제로 확인한 방법과 결과를 장별로 
 
 ## 최종 프로젝트
 
-책의 각 단계에서 비교·복구에 사용하는 완성 Source는 이 공개 독자 저장소에 있습니다.  
+책의 각 단계에서 비교·복구에 사용하는 완성 Source는 이 공개 독자 저장소에 있습니다.
 개발용 개별 프로젝트 저장소는 비공개이며 실습 시작에 필요하지 않습니다.
 
 <table width="100%">

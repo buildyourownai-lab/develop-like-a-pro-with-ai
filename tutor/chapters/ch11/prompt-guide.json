@@ -2,7 +2,7 @@
   "schema_version": 1,
   "chapter": 11,
   "project": "ai-stock-briefing",
-  "manuscript_sha256": "97eef88a60f671280b90b06a783ceabaddf1aed9e28e5526d8f7f28aac5c7281",
+  "manuscript_sha256": "2124eaa6c3cf2df773761b6e89b9e242e1702a9cddc7b55ec088f58a9270402b",
   "entries": [
     {
       "id": "P11-01",
@@ -51,7 +51,7 @@
       "id": "P11-04",
       "source": "prompts.md",
       "block_index": 4,
-      "sha256": "07b52480a7e215268059a1069b50f5ab925e83561a9e984472b340e233975420",
+      "sha256": "67dd3b92d9aaa19526a8d75efb297f71d9fd332afa73c9d6cea83caed41619ea",
       "title": "Gemini는 우리 서버를 통해 부릅니다",
       "target": "coding-assistant",
       "kind": "main",

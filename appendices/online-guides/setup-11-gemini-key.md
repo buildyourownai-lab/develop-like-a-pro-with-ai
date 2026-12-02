@@ -1,6 +1,6 @@
 # 11장 · Gemini API Key 준비
 
-[ 11장 실습으로 돌아가기](https://www.studyailab.com/develop/chapters/11) · 이 안내는 해당 장에서 계정·서비스를 준비할 때 사용합니다.
+[ 11장 실습으로 돌아가기](https://www.studyailab.com/dev/11) · 이 안내는 해당 장에서 계정·서비스를 준비할 때 사용합니다.
 
 Google AI Studio로 이동합니다.
 
@@ -20,4 +20,4 @@ https://aistudio.google.com/app/apikey
 
 \[화면 11-3 \| API 키 화면에서 만들기를 선택하고, 키 이름과 프로젝트를 정한 뒤, 발급된 키의 프로젝트와 결제 등급을 확인하는 흐름 --- 키 값은 마지막 네 글자만 보인다\]
 
-준비가 끝나면 [11장 요청문](https://www.studyailab.com/develop/chapters/11#commands)으로 돌아갑니다. 인증값은 책에서 지정한 안전한 입력 위치에 직접 넣고, 실제 연결 결과는 장의 검사로 확인합니다.
+준비가 끝나면 [11장 요청문](https://www.studyailab.com/dev/11#commands)으로 돌아갑니다. 인증값은 책에서 지정한 안전한 입력 위치에 직접 넣고, 실제 연결 결과는 장의 검사로 확인합니다.

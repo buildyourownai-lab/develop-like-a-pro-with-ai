@@ -20,7 +20,7 @@
 
 ~~~prompt
 Development Lab
-https://www.studyailab.com/develop
+https://www.studyailab.com/dev
 에서 지금 진행 중인 장의 소스·검증 안내를 열고, 연결된 장별 Source를 찾아줘.
 
 내 현재 작업을 먼저 안전하게 보존해줘.

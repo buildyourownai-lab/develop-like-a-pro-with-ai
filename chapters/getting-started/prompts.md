@@ -29,7 +29,7 @@ Claude Desktop에서 Code 탭을 열고 내 컴퓨터의 폴더를 작업 폴더
 ## Study AI Lab 튜터를 한 번 설정합니다
 
 ~~~prompt
-이 실습 폴더에 개발책의 Study AI Lab 튜터를 설정해줘. 공식 안내는 https://www.studyailab.com/develop/mcp#connect 이야. Study AI Lab MCP 주소는 https://mcp.studyailab.com 이야.
+이 실습 폴더에 개발책의 Study AI Lab 튜터를 설정해줘. 공식 안내는 https://www.studyailab.com/dev/tutor#connect 이야. Study AI Lab MCP 주소는 https://mcp.studyailab.com 이야.
 
 같은 공식 주소가 있으면 재사용해줘. 새 설정은 이 작업 폴더에만 적용할 수 있는지 확인하고, 변경할 내용을 보여준 뒤 내가 승인한 뒤에만 진행해줘. 기존 설정은 덮어쓰지 말고, 로그인이나 새 대화가 필요하면 한 단계씩 알려줘.
 

@@ -5,7 +5,7 @@
   "number": 12,
   "title": "12장. 더 빠르고 비용은 적게 드는 서비스로 개선합니다",
   "manuscript": "book/17-chapter-12.md",
-  "manuscript_sha256": "83df3a365705c87ad6a634694a148c40f3817fd794e4dffe3dab0fe9e9e48555",
+  "manuscript_sha256": "cb31db67ce2bae90e94bd8456371c0242aea128e3d0d9fa302c13623a465d48b",
   "outcome": "자료와 브리핑을 저장·재사용해 호출을 줄이고 품질을 유지합니다.",
   "project": "ai-stock-briefing",
   "start_state": "11장의 운영 서비스와 근거 검증이 있습니다.",

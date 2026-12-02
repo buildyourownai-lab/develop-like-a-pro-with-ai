@@ -17,6 +17,6 @@
 19~20장은 댓글 도구, 21~22장은 주식 대화입니다. 이전 원격 챗봇·경영 보고와 섞지 않습니다. 최신 본문 부록과 해당 장 명세의 판본을 먼저 확인합니다.
 ## 상세 지원 자료 (2026-10-10)
 
-온라인 상세 안내: https://www.studyailab.com/develop/resources/appendix-e
+온라인 상세 안내: https://www.studyailab.com/dev/appendix/e
 
 자료 묶음의 상세 경로: appendices/appendix-e/guides/book-detail.md. 설치 폴더에 이 경로가 없으면 받은 독자 자료 원본 또는 온라인 안내를 확인합니다. 찾지 못한 자료는 만들어 채우지 않습니다. 기존 부록별 지도·보존·권한 판단을 그대로 적용합니다.

@@ -18,13 +18,13 @@
 
 ## 온라인 자료 입구
 
-https://www.studyailab.com/develop/updates
+https://www.studyailab.com/dev/updates
 
 사이트에서 현재 장·자료 판본·갱신일을 확인하고 연결된 요청문·Source·검증을 안내합니다. 다운로드 실패는 미연결로 기록합니다.
 
 출간 검증 기준일은 2026-10-10입니다. 과거 실제 실행 버전과 현재 확인한 도구 버전을 구분하고, 미실시를 검증 완료로 기록하지 않습니다.
 ## 상세 지원 자료 (2026-10-10)
 
-온라인 상세 안내: https://www.studyailab.com/develop/resources/appendix-f
+온라인 상세 안내: https://www.studyailab.com/dev/appendix/f
 
 자료 묶음의 상세 경로: appendices/appendix-f/guides/book-detail.md. 설치 폴더에 이 경로가 없으면 받은 독자 자료 원본 또는 온라인 안내를 확인합니다. 찾지 못한 자료는 만들어 채우지 않습니다. 기존 부록별 지도·보존·권한 판단을 그대로 적용합니다.
