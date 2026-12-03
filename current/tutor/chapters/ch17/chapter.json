@@ -4,7 +4,7 @@
   "number": 17,
   "title": "17장. 같은 서비스를 iPhone 앱으로 만듭니다",
   "manuscript": "book/23-chapter-17.md",
-  "manuscript_sha256": "b15d5deb79df0091177117ae168c828261b0320bd6070bfb60748a8866c68471",
+  "manuscript_sha256": "2a0517ff5391b6a14b8594840427312611368053c013dbe488170bdbcb61d46d",
   "outcome": "같은 핵심 기능을 iPhone Simulator에서 확인합니다.",
   "project": "ai-stock-briefing",
   "start_state": "공통 앱 계획과 기존 서버가 있으며 Mac 실행 환경을 준비합니다.",
