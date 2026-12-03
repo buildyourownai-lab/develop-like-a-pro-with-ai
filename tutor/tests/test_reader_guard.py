@@ -60,7 +60,8 @@ class ReaderWording(unittest.TestCase):
         self.assertIn('지금은 Python을 설치하지 않아도 됩니다', setup_guide)
         self.assertIn('같은 작업 폴더에서 새 Code 대화', setup_guide)
         self.assertIn('/dev/start#check', setup_guide)
-        self.assertIn('P01-03의 전문·출처·책 판본·자료 판본', setup_guide)
+        self.assertIn('1장 주소가 studyailab.com/dev/01', setup_guide)
+        self.assertIn('P01-03의 전문과 출처', setup_guide)
         self.assertIn('없다면 설치를 시작하지 말고', support)
         self.assertIn('공개 자료 조회는 계속', support)
 
