@@ -40,8 +40,8 @@ class ReaderWording(unittest.TestCase):
         prompt = prep_prompts()[4]
         self.assertIn('Study AI Lab MCP', prompt)
         self.assertIn('https://mcp.studyailab.com', prompt)
-        for safeguard in ('같은 공식 주소가 있으면 재사용', '이 작업 폴더에만',
-                          '내가 승인한 뒤에만', '덮어쓰지 말고',
+        for safeguard in ('같은 공식 주소가 이미 등록돼 있으면 재사용', '지금 연 폴더에만',
+                          '내가 승인하면 등록', '기존 설정을 덮어쓰거나 다른 폴더에 등록하지 마',
                           '별도 튜터나 Skill을 설치하거나 예제 프로그램을 실행하지 마', '원격으로 보내지 마'):
             self.assertIn(safeguard, prompt)
 
@@ -54,7 +54,11 @@ class ReaderWording(unittest.TestCase):
 
     def test_missing_python_does_not_reinstall_or_block_public_lookup(self):
         connect, support = prep_prompts()[4], local_check_prompt()
-        self.assertIn('Python이 없어도 자료 연결은 확인', connect)
+        setup_guide = (TUTOR / 'SETUP.md').read_text(encoding='utf-8')
+        self.assertIn('이 대화에서는 1장 자료를 조회하지 마', connect)
+        self.assertIn('같은 폴더의 새 Code 대화', connect)
+        self.assertIn('지금은 Python을 설치하지 않아도 됩니다', setup_guide)
+        self.assertIn('같은 작업 폴더에서 준비편의 자료 확인 요청문을 보냅니다', setup_guide)
         self.assertIn('없다면 설치를 시작하지 말고', support)
         self.assertIn('공개 자료 조회는 계속', support)
 
