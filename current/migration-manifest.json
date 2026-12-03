@@ -502,23 +502,20 @@
   "author_private_dependencies": false,
   "unchanged_chapters_01_12": {
     "repository": "https://github.com/buildyourownai-lab/develop-like-a-pro-with-ai",
-    "fixed_revision": "cfdd9d0754b6ea4d44ac1d99e1ac702d42b49aa3",
+    "fixed_revision": "fb9c4eca59d64c8688ce6ae9c761401bb768dd97",
     "contract_template": "tutor/chapters/chNN/chapter.json",
     "prompt_guide_template": "tutor/chapters/chNN/prompt-guide.json",
     "prompts_template": "tutor/chapters/chNN/prompts.md",
     "execution_evidence_inherited": false,
     "worktree_dirty_changes_included": false,
-    "previous_fixed_revision": "adb6e73166c392136d4877457a8ba2ad12bc6b51",
+    "previous_fixed_revision": "cfdd9d0754b6ea4d44ac1d99e1ac702d42b49aa3",
     "authorized_delta_chapters": [
       1,
       6,
-      8,
-      9,
-      11,
-      12
+      9
     ],
     "initial_legacy_provenance_revision": "41a346a05922e884073d2d2f37c3011a6a88a6db",
-    "revision_reason": "Pin editorial corrections to manuscript provenance; retain all executable prompt bodies and lesson contracts."
+    "revision_reason": "Align chapter entry and readiness with the prepared folders and user-scoped MCP connection. Prompt text and IDs remain unchanged."
   },
   "part_source_mapping": "part-sources.json"
 }
