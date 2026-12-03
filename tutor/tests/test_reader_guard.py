@@ -36,15 +36,16 @@ class ReaderWording(unittest.TestCase):
             self.assertIsNone(TECH.search(prompt), f'technical option in {identifier}')
             self.assertIsNone(BANNED.search(prompt), f'status wording in {identifier}')
 
-    def test_single_mcp_connection_preserves_scope_and_secrets(self):
+    def test_single_mcp_connection_checks_approved_user_scope_in_all_projects(self):
         prompt = prep_prompts()[4]
-        self.assertIn('Study AI Lab MCP', prompt)
-        self.assertIn('https://mcp.studyailab.com', prompt)
-        for safeguard in ('현재 폴더에서 이 주소의 연결을 쓸 수 있으면 재사용', 'HTTP로 이 폴더에만',
-                          '이 폴더에 등록할까요?”라고 물은 뒤 기다려줘', '승인받으면',
-                          '다른 폴더를 조사하거나 기존 설정을 덮어쓰지 마',
-                          '중간 보고는 생략하고 한국어로만', '별도 튜터나 Skill을 설치하거나 예제를 실행하지 마',
-                          '원격으로 보내지 마'):
+        for project in ('movie-report', 'apartment-explorer', 'ai-stock-briefing', 'ai-shorts-maker'):
+            self.assertIn(project, prompt)
+        for safeguard in ('MCP 등록 이름은 studyailab', 'https://mcp.studyailab.com',
+                          '이 컴퓨터의 내 Code 프로젝트 전체', '승인을 기다려줘',
+                          '승인 후 없는 폴더만', 'HTTP 사용자 범위(--scope user)',
+                          '사용자 범위 등록은 재사용', '기존 파일과 설정은 보존',
+                          '각 폴더에서의 사용자 범위 등록을 확인', '설정 확인',
+                          '실패하면 안 된 항목', '개인 파일·진도·인증값은 보내지 말고'):
             self.assertIn(safeguard, prompt)
 
     def test_local_support_checks_integrity_and_requires_approval(self):
@@ -57,19 +58,19 @@ class ReaderWording(unittest.TestCase):
     def test_missing_python_does_not_reinstall_or_block_public_lookup(self):
         connect, support = prep_prompts()[4], local_check_prompt()
         setup_guide = (TUTOR / 'SETUP.md').read_text(encoding='utf-8')
-        self.assertIn('이 대화에서는 1장 자료를 조회하지 마', connect)
-        self.assertIn('지금은 Python을 설치하지 않아도 됩니다', setup_guide)
-        self.assertIn('같은 작업 폴더에서 새 Code 대화', setup_guide)
+        self.assertIn('자료 조회·실습은 하지 마', connect)
+        self.assertIn('조회에는 Python이 필요하지 않습니다', setup_guide)
+        self.assertIn('movie-report의 새 대화', setup_guide)
         self.assertIn('/dev/start#check', setup_guide)
-        self.assertIn('1장 주소가 studyailab.com/dev/01', setup_guide)
-        self.assertIn('P01-01의 전문과 출처', setup_guide)
+        self.assertIn('둘 다 읽었을 때만 **준비 완료**', setup_guide)
+        self.assertIn('P01-01 전문과 출처', setup_guide)
         self.assertIn('없다면 설치를 시작하지 말고', support)
         self.assertIn('공개 자료 조회는 계속', support)
 
     def test_setup_guide_uses_one_product_and_preserves_unverified_boundaries(self):
         text = (TUTOR / 'SETUP.md').read_text(encoding='utf-8')
         for boundary in ('https://mcp.studyailab.com', '/dev/tutor#connect',
-                         '/dev/tutor#support-files', '개인·조직 전체 설정으로 임의 변경하지',
+                         '/dev/tutor#support-files', '이 컴퓨터의 내 Code 프로젝트 전체',
                          '파일 검증에 실패한 코드를 실행하지', '조회나 미리보기만으로 진도를 저장하지',
                          '이전 진도를 추측하지', '별도 튜터나 필수 Skill을 설치하거나 두 번째 MCP를 등록하지'):
             self.assertIn(boundary, text)

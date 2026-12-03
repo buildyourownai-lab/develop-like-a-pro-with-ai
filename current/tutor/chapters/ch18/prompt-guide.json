@@ -2,7 +2,7 @@
   "schema_version": 1,
   "chapter": 18,
   "project": "ai-shorts-maker",
-  "manuscript_sha256": "b87f9de1938e2151b4e6541bbbcb67306bda0ee72585eff45526a96c61e84c90",
+  "manuscript_sha256": "09ad4bfa6a4b351a89be361bd1929d5eb0f2b641204a20d01914a7907e62945a",
   "entries": [
     {
       "id": "P16-01",
@@ -13,7 +13,7 @@
       "target": "coding-assistant",
       "kind": "tutor",
       "when": "시작 전 확인 단계에서 앞 단계의 실제 결과를 확인한 뒤",
-      "before": "현재 프로젝트의 AI: 현재 프로젝트와 실제 입력·선택·자산을 확인한다. 유료 생성은 독자가 승인한 범위에서만 진행한다.",
+      "before": "준비편에서 만든 ai-shorts-maker가 Code 탭에 열려 있는지 확인합니다.",
       "after": "실제 산출물·미확인·다음 인계를 구분한다. Flow 명령은 사용자가 실제 참조를 선택한 뒤 입력한다.",
       "objective_ids": []
     },

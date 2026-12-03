@@ -2,7 +2,7 @@
   "schema_version": 1,
   "chapter": 6,
   "project": "apartment-explorer",
-  "manuscript_sha256": "566c0d716b30274892576a0b07748310276e5b262379b332faa581b0a6ab063f",
+  "manuscript_sha256": "dd23ecb4abe64316280d035ed397747261ac4ed28b5bfad05cf2248459c0fcd9",
   "entries": [
     {
       "id": "P06-01",
@@ -13,7 +13,7 @@
       "target": "coding-assistant",
       "kind": "tutor",
       "when": "6장을 처음 시작하거나 현재 장의 시작 조건을 확인해 달라고 요청할 때",
-      "before": "새 apartment-explorer 프로젝트를 만들 단계이며 앞 PART 작업은 별도 보존합니다. 이미 확인된 장·프로젝트는 다시 묻지 않고 현재 기록과 실제 상태를 대조합니다.",
+      "before": "준비편에서 만든 apartment-explorer가 Code 탭에 열려 있는지 확인합니다.",
       "after": "목표·현재 프로젝트·선행 상태·첫 행동 하나를 확인합니다. 시작 안내만으로 구현·설치·프로젝트 교체를 하지 않습니다.",
       "objective_ids": []
     },
@@ -26,7 +26,7 @@
       "target": "coding-assistant",
       "kind": "main",
       "when": "새 프로젝트 시작 시 적용할 공통 Git 준비 원칙을 추가할 때",
-      "before": "독자가 movie-report 옆에 apartment-explorer를 만들고 Code 탭에서 로컬 작업 폴더로 선택했는지 확인합니다. 기존 공통 지침을 읽습니다.",
+      "before": "준비편에서 만든 apartment-explorer가 새 Code 대화에 열려 있는지 확인합니다. 기존 공통 지침을 읽습니다.",
       "after": "새 프로젝트만 별도 Git·비공개 저장소로 연결하고 첫 정상 기록만 처음 보내는 원칙이 기존 내용과 함께 남았는지 확인합니다.",
       "objective_ids": [
         "ch06-g01"

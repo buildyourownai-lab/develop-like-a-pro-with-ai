@@ -5,10 +5,10 @@
   "number": 9,
   "title": "9장. 국내 증시와 궁금한 종목을 한눈에 봅니다",
   "manuscript": "book/14-chapter-09.md",
-  "manuscript_sha256": "7c13b01ee8362f9d92f91d3c6f0044f8cd59fd08dc55983065d24045ec06d431",
+  "manuscript_sha256": "099d1e42276e23ad7c3e7d09ce31ca043b491ce71d0d0e13f62828ec85080d03",
   "outcome": "공식 시세로 시장과 종목·차트 화면을 만듭니다.",
   "project": "ai-stock-briefing",
-  "start_state": "별도 주식 프로젝트를 시작하며 아파트 결과물은 그대로 둡니다.",
+  "start_state": "준비편에서 만든 ai-stock-briefing을 새 Code 대화에서 엽니다. 아파트 결과물은 보존합니다.",
   "previously_completed_features": "API·Secret·웹·배포의 작업 방식",
   "required_services": [
     "data-go-kr",

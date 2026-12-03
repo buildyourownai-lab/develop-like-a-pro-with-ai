@@ -135,7 +135,7 @@
     }
   ],
   "completion_rule": "All required objectives have accepted, current evidence; intentional failures use explicit expected_outcome; never auto-edit to pass.",
-  "handoff": "17장까지의 주식 프로젝트는 보존하고, 18장에서는 별도 ai-shorts-maker 폴더를 만들어 선택함",
+  "handoff": "17장까지의 주식 프로젝트는 보존하고, 18장에서는 준비편의 ai-shorts-maker 폴더를 새 Code 대화에서 열기",
   "intentional_failure_policy": "Mac이 없어 읽기만 한 경우를 실행 완료로 세지 않습니다. Android 완료와 iPhone 실행 검증은 별개입니다.",
   "reference_binding": "../../source-registry.json#/chapters/ch17",
   "start_finish_policy": "Continue own project; START/FINISH only for comparison or explicitly selected restart. No future feature preload.",

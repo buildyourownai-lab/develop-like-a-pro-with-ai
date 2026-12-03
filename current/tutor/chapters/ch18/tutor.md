@@ -8,7 +8,7 @@
 
 ## 이어갈 상태
 
-Windows 파일 탐색기 또는 Mac Finder에서 ai-shorts-maker 새 폴더를 직접 만들고, Claude Desktop Code 탭의 로컬에서 엽니다. 기존 폴더가 있으면 작업을 확인하고 이어 사용합니다. 튜터는 학습 순서를 안내하고 Code 탭 AI가 프로젝트 하위 폴더와 파일을 만듭니다.
+준비편에서 만든 ai-shorts-maker를 새 Code 대화에서 엽니다. 영상 기획 자료는 이 폴더에 저장합니다.
 
 ## 학습 경계
 
