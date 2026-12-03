@@ -58,7 +58,9 @@ class ReaderWording(unittest.TestCase):
         self.assertIn('이 대화에서는 1장 자료를 조회하지 마', connect)
         self.assertIn('같은 폴더의 새 Code 대화', connect)
         self.assertIn('지금은 Python을 설치하지 않아도 됩니다', setup_guide)
-        self.assertIn('같은 작업 폴더에서 준비편의 자료 확인 요청문을 보냅니다', setup_guide)
+        self.assertIn('같은 작업 폴더에서 새 Code 대화', setup_guide)
+        self.assertIn('/dev/start#check', setup_guide)
+        self.assertIn('P01-03의 전문·출처·책 판본·자료 판본', setup_guide)
         self.assertIn('없다면 설치를 시작하지 말고', support)
         self.assertIn('공개 자료 조회는 계속', support)
 
