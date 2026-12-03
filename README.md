@@ -1,7 +1,5 @@
-[![Projects](https://img.shields.io/badge/Projects-6-D1495B)](#최종-프로젝트)
-[![Chapters](https://img.shields.io/badge/Chapters-20%2F20-7357D8)](chapters/)
-[![Prompts](https://img.shields.io/badge/Prompts-249-3A86FF)](chapters/)
-[![Verification](https://img.shields.io/badge/Verification-검증_자료-2A9D8F)](verification/)
+[![Parts](https://img.shields.io/badge/Parts-5-D1495B)](#실습-목차)
+[![Chapters](https://img.shields.io/badge/Chapters-20%2F20-7357D8)](https://www.studyailab.com/dev/resources)
 
 <p align="left"><img src="assets/brand/studyailab-logo.svg" alt="Study AI Lab 로고" width="13%"><img src="assets/brand/brand-divider.svg" alt="" width="4.1%"><img src="assets/brand/book-title.svg" alt="프로처럼 AI로 코딩 없이 개발하기" width="49.6%"><img src="assets/brand/brand-divider.svg" alt="" width="4.1%"><img src="assets/brand/repository-title.svg" alt="공식 실습 자료" width="24.2%"></p>
 
@@ -33,7 +31,7 @@ Study AI Lab에서는 두 책과 실습 공간, 완성한 결과물을 함께 �
 | 로컬 지원 파일 안내 | [지원 파일](https://www.studyailab.com/dev/tutor#support-files) |
 | 요청문 다시 보기·복사, 설치 안내와 부록 | [자료실](https://www.studyailab.com/dev/resources) |
 | 완성 코드와 요청문 원본 | [장별 자료와 Source](https://www.studyailab.com/dev/resources) |
-| 저자가 확인한 방법과 실행 결과 | [검증 자료](verification/) |
+| 13~20장 실습 자료와 확인 범위 | [장별 자료](current/) |
 
 MCP는 공개 자료를 읽습니다. 실제 프로젝트 확인·실행·진도 기록은 내 컴퓨터의 개발 AI와 [로컬 지원 도구](support/)가 맡으며, 경로·증거·키를 원격 MCP에 보내지 않습니다. 지원 도구의 명령 옵션은 AI가 처리하므로 독자가 외울 필요가 없습니다. 현재 연결·첫 행동을 실제 확인한 환경은 Codex CLI입니다. Claude Desktop Code 탭·Windows·각 장 전체 재현은 아직 새 통합 경로의 검증 완료로 안내하지 않습니다.
 
@@ -92,78 +90,19 @@ verification/에는 저자가 실제로 확인한 방법과 결과를 장별로 
 | [10](verification/chapter-10/) | 같은 화면 + 회사가 직접 제출한 공시와 DART 원문 | 완료 기준 6/6 통과 · OpenDART 실제 응답 477건 확인 · Test 48개 전부 통과(이 장에서 새로 생긴 것 25개) | 2026-08-30 |
 | [11](verification/chapter-11/) | 같은 화면 + 확인된 근거 안에서만 설명하는 AI 브리핑 | 완료 기준 6/6 통과 · 실제 Gemini 호출로 확인 · Test 100개 전부 통과(이 장에서 새로 생긴 것 52개) | 2026-08-31 |
 | [12](verification/chapter-12/) | 같은 서비스를 더 빠르고 적은 호출로 동작하게 만든 결과 | 완료 기준 6/6 통과 · 주식 데이터 1.339초 → 0.088초 · AI 브리핑 3.350초 → 0.076초 · Test 113개 전부 통과(이 장에서 새로 생긴 것 13개) | 2026-08-31 |
-| [13](verification/chapter-13/) | 앱을 어디까지 만들지 정한 계획 | 완료 기준 9/9 통과 · 실제 구현과 모순 없음 · Test 113개 전부 통과(이 장에서 새로 생긴 것 없음) | 2026-08-31 |
-| [14](verification/chapter-14/) | 같은 서비스를 사용하는 Android 앱 | 완료 기준 9/9 통과 · 공식 Emulator의 앱에서 직접 사용 · Test 136개 전부 통과(이 장에서 새로 생긴 것 23개) | 2026-08-31 |
-| [15](verification/chapter-15/) | 같은 서비스를 사용하는 iPhone 앱 | 완료 기준 9/9 통과 · 공식 Simulator의 앱에서 직접 사용 · Test 165개 전부 통과(이 장에서 새로 생긴 것 29개) | 2026-08-31 |
-| [16](verification/chapter-16/) | 60초에 조금 못 미치는 세로 Shorts 한 편 | 완성 영상 56.36초 · 1080×1920 세로 · 목소리·음악·자막 확인 · 맞춤법 Gate 포함 자동 검사 9건 전부 통과 | 2026-09-06 |
-| [17](verification/chapter-17/) | 업로드 전 검사 기준과 AI Reviewer | 정상 영상 13항목 통과 UPLOAD READY · 망가뜨린 사본은 5항목 실패로 NOT READY | 2026-08-29 |
-| [18](verification/chapter-18/) | 실제 채널에 올라간 영상 | 실제 비공개 업로드 확인 · 업로드 권한 하나만 요청 · 업로드 규칙 검사 6건 전부 통과 | 2026-08-29 |
-| [19](verification/chapter-19/) | 유튜브 댓글 읽기·분류·초안 | 현행 Source·검증 범위는 장별 자료 참조 | 2026-09-14 |
-| [20](verification/chapter-20/) | 허용한 댓글의 제한된 자동답글 | 현행 Source·검증 범위는 장별 자료 참조 | 2026-09-14 |
-| [21](verification/chapter-21/) | 주식서비스 챗봇의 기능·사용 흐름·디자인 기획 | 기획서와 튜터·Source 연결을 검증 · 이 장에서는 제품 코드를 추가하지 않음 · 변경 후 독자 재현은 별도 확인 대상 | 2026-09-14 |
-| [22](verification/chapter-22/) | 기존 주식서비스에 연결한 로컬 챗봇 | 세 조회 기능과 두 답변 영역 검증 · 기존 주식 화면·앱 API·브리핑 Cache 유지 · 공개 운영 확장과 구분 | 2026-09-14 |
+13~20장의 준비와 확인 범위는 [각 장의 자료](current/verification/)를 참고하세요.
 
-각 장의 근거는 verification/chapter-NN/에 있습니다.
+## 실습 목차
 
-## 최종 프로젝트
+| PART | 장 | 결과물 |
+|---|---|---|
+| 1 | [1~5장](https://www.studyailab.com/dev/part/1) | 영화 흥행 Excel 보고서 |
+| 2 | [6~8장](https://www.studyailab.com/dev/part/2) | 아파트 탐색 웹서비스 |
+| 3 | [9~14장](https://www.studyailab.com/dev/part/3) | 주식 브리핑과 웹 챗봇 |
+| 4 | [15~17장](https://www.studyailab.com/dev/part/4) | Android·iPhone 앱 |
+| 5 | [18~20장](https://www.studyailab.com/dev/part/5) | YouTube 영상과 게시 자료 |
 
-책의 각 단계에서 비교·복구에 사용하는 완성 Source는 이 공개 독자 저장소에 있습니다.
-개발용 개별 프로젝트 저장소는 비공개이며 실습 시작에 필요하지 않습니다.
-
-<table width="100%">
-  <thead>
-    <tr>
-      <th align="center" width="90">PART</th>
-      <th align="center" width="90">장</th>
-      <th align="center" width="223">공개 완성 Source</th>
-      <th align="center" width="326">내용</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td align="center" width="90">1</td>
-      <td align="center" width="90">1–5</td>
-      <td align="left" width="223"><a href="chapters/ch05/source/movie-report/">movie-report</a></td>
-      <td align="left" width="326">영화 흥행 보고서</td>
-    </tr>
-    <tr>
-      <td align="center" width="90">2</td>
-      <td align="center" width="90">6–8</td>
-      <td align="left" width="223"><a href="chapters/ch08/source/apartment-explorer/">apartment-explorer</a></td>
-      <td align="left" width="326">아파트 탐색 서비스</td>
-    </tr>
-    <tr>
-      <td align="center" width="90">3</td>
-      <td align="center" width="90">9–12</td>
-      <td align="left" width="223"><a href="chapters/ch12/source/ai-stock-briefing/">ai-stock-briefing</a></td>
-      <td align="left" width="326">국내주식 AI 브리핑 웹서비스</td>
-    </tr>
-    <tr>
-      <td align="center" width="90">4</td>
-      <td align="center" width="90">13–15</td>
-      <td align="left" width="223"><a href="chapters/ch15/source/ai-stock-briefing/">ai-stock-briefing</a></td>
-      <td align="left" width="326">Android·iPhone 앱</td>
-    </tr>
-    <tr>
-      <td align="center" width="90">5</td>
-      <td align="center" width="90">16–18</td>
-      <td align="left" width="223"><a href="chapters/ch18/source/ai-shorts-maker/">ai-shorts-maker</a></td>
-      <td align="left" width="326">AI 쇼츠 제작</td>
-    </tr>
-    <tr>
-      <td align="center" width="90">6</td>
-      <td align="center" width="90">19–20</td>
-      <td align="left" width="223"><a href="chapters/ch20/source/ai-media-works/">ai-media-works</a></td>
-      <td align="left" width="326">유튜브 댓글 읽기·답글 도구</td>
-    </tr>
-    <tr>
-      <td align="center" width="90">6</td>
-      <td align="center" width="90">21–22</td>
-      <td align="left" width="223"><a href="chapters/ch22/source/ai-stock-briefing/">ai-stock-briefing</a></td>
-      <td align="left" width="326">주식서비스 챗봇 기획·구현</td>
-    </tr>
-  </tbody>
-</table>
+장별 완성 Source와 확인 범위는 [장별 자료실](https://www.studyailab.com/dev/resources)에서 찾을 수 있습니다.
 
 ## 자료 운영 원칙
 
