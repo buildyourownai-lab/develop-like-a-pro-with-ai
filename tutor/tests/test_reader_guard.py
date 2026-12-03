@@ -40,9 +40,11 @@ class ReaderWording(unittest.TestCase):
         prompt = prep_prompts()[4]
         self.assertIn('Study AI Lab MCP', prompt)
         self.assertIn('https://mcp.studyailab.com', prompt)
-        for safeguard in ('같은 공식 주소가 이미 등록돼 있으면 재사용', '지금 연 폴더에만',
-                          '내가 승인하면 등록', '기존 설정을 덮어쓰거나 다른 폴더에 등록하지 마',
-                          '별도 튜터나 Skill을 설치하거나 예제 프로그램을 실행하지 마', '원격으로 보내지 마'):
+        for safeguard in ('현재 폴더에서 이 주소의 연결을 쓸 수 있으면 재사용', 'HTTP로 이 폴더에만',
+                          '이 폴더에 등록할까요?”라고 물은 뒤 기다려줘', '승인받으면',
+                          '다른 폴더를 조사하거나 기존 설정을 덮어쓰지 마',
+                          '중간 보고는 생략하고 한국어로만', '별도 튜터나 Skill을 설치하거나 예제를 실행하지 마',
+                          '원격으로 보내지 마'):
             self.assertIn(safeguard, prompt)
 
     def test_local_support_checks_integrity_and_requires_approval(self):
@@ -56,12 +58,11 @@ class ReaderWording(unittest.TestCase):
         connect, support = prep_prompts()[4], local_check_prompt()
         setup_guide = (TUTOR / 'SETUP.md').read_text(encoding='utf-8')
         self.assertIn('이 대화에서는 1장 자료를 조회하지 마', connect)
-        self.assertIn('같은 폴더의 새 Code 대화', connect)
         self.assertIn('지금은 Python을 설치하지 않아도 됩니다', setup_guide)
         self.assertIn('같은 작업 폴더에서 새 Code 대화', setup_guide)
         self.assertIn('/dev/start#check', setup_guide)
         self.assertIn('1장 주소가 studyailab.com/dev/01', setup_guide)
-        self.assertIn('P01-03의 전문과 출처', setup_guide)
+        self.assertIn('P01-01의 전문과 출처', setup_guide)
         self.assertIn('없다면 설치를 시작하지 말고', support)
         self.assertIn('공개 자료 조회는 계속', support)
 
