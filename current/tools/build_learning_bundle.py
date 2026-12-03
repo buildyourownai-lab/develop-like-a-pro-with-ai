@@ -38,7 +38,7 @@ def prompts(text,kind="prompt"):
  return blocks
 
 def build(public,manuscript,output,include_support=False,legacy_revision=None):
- legacy_revision=legacy_revision or subprocess.check_output(["git","rev-parse","HEAD"],cwd=public,text=True).strip()
+ legacy_revision=legacy_revision or read(safe_path(public,"current/migration-manifest.json"))["unchanged_chapters_01_12"]["fixed_revision"]
  if not re.fullmatch(r"[0-9a-f]{40}",legacy_revision):raise ValueError("A fixed legacy Git commit is required")
  def legacy(relative):return subprocess.check_output(["git","show",f"{legacy_revision}:{relative}"],cwd=public)
  # Never replace a previous release or follow a symlink at the output boundary.
