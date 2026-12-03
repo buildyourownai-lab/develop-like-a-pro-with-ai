@@ -52,7 +52,7 @@ def package(directory, output):
     require(not any((p / ".git").exists() for p in (parent, *parent.parents)), "Output must be outside Git checkouts")
     require(not destination.exists() and not receipt_path.exists() and not receipt_path.is_symlink(),
             "Output already exists")
-    root = "studyailab-" + m["content_revision"]
+    root = "studyailab-" + m.get("content_revision", m["book_id"] + "-support")
     require(all(c.isalnum() or c in "_.-" for c in root), "Invalid archive root")
     paths = ["manifest.json", *bundle.files]
     # The validated original bytes, including the original manifest, are preserved.
@@ -74,12 +74,12 @@ def package(directory, output):
                 info.compress_type = zipfile.ZIP_STORED
                 archive.writestr(info, raw)
         raw = staged.read_bytes()
-        receipt = {"schema_version": 1, "book_id": m["book_id"], "edition_id": m["edition_id"],
-                   "content_revision": m["content_revision"], "bundle_sha256": m["bundle_sha256"],
+        receipt = {"schema_version": 1, "book_id": m["book_id"], "bundle_sha256": m["bundle_sha256"],
                    "archive_root": root, "archive_file": destination.name,
                    "archive_byte_length": len(raw), "archive_sha256": hashlib.sha256(raw).hexdigest(),
                    "archive_entries": len(entries), "compression": "stored",
                    "support_files_included": True, "project_executed": False, "actual_host_verified": False}
+        receipt.update({key: m[key] for key in ("edition_id", "content_revision") if key in m})
         staged_receipt = Path(temporary) / "receipt.json"
         staged_receipt.write_bytes(canonical(receipt) + b"\n")
         linked = False

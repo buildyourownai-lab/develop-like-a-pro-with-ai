@@ -22,7 +22,7 @@ def verify_chunks(metadata_path, chunk_paths):
     for c in chunks:
         require(all(c.get(k) == meta.get(k) for k in ("book_id", "edition_id", "bundle_sha256")), "Chunk identity mismatch")
     return {"status": "verified_chunks", "chunk_count": len(chunks), "byte_length": data["byte_length"],
-            "byte_sha256": data["byte_sha256"], "content_revision": meta["content_revision"],
+            "byte_sha256": data["byte_sha256"],
             "contract_text": contract}
 
 
@@ -31,7 +31,7 @@ def main(argv=None):
     parser.add_argument("command", choices=["doctor", "inspect", "prompt", "hint", "progress", "record", "verify-bundle", "verify-chunks"])
     parser.add_argument("--bundle", help="Pinned manifest.json path (required except verify-chunks)")
     parser.add_argument("--book")
-    parser.add_argument("--edition")
+    parser.add_argument("--edition", help=argparse.SUPPRESS)
     parser.add_argument("--metadata", help="verify-chunks: saved raw 'chunked' MCP response file")
     parser.add_argument("--chunks", nargs="+", help="verify-chunks: saved raw chunk response files, in index order")
     parser.add_argument("--chapter")
@@ -53,10 +53,10 @@ def main(argv=None):
             result = verify_chunks(args.metadata, args.chunks)
             sys.stdout.buffer.write(canonical(result) + b"\n")
             return 0
-        require(args.bundle and args.book and args.edition, "Bundle, book and edition are required")
+        require(args.bundle, "Bundle manifest is required")
         bundle = Bundle(args.bundle, args.book, args.edition)
-        result = {"support_version": VERSION, "book_id": args.book, "edition_id": args.edition,
-                  "content_revision": bundle.manifest["content_revision"], "bundle_sha256": bundle.manifest["bundle_sha256"]}
+        result = {"support_version": VERSION, "book_id": bundle.manifest["book_id"],
+                  "bundle_sha256": bundle.manifest["bundle_sha256"]}
         if args.command in {"verify-bundle", "doctor"}:
             if args.command == "doctor" and args.project:
                 Project(args.project).state()

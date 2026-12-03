@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "manuscript": "book/28-part-05-finale.md",
+  "manuscript_sha256": "56376cdf8b749279323fd1bf880654d5eec395af9589b428a7dadbc6fa3be5eb",
+  "entries": [
+    {
+      "id": "P-PART05-01",
+      "source": "prompts.md",
+      "block_index": 1,
+      "target": "coding-assistant",
+      "kind": "conditional",
+      "when": "새 소재를 독립 프로젝트에서 기획하려고 선택했을 때",
+      "before": "기존 영상 프로젝트와 미디어·계정·진행 기록을 보존합니다.",
+      "after": "공개 기획명세로 다음 소재 후보만 제안하고 멈춥니다.",
+      "sha256": "407923f323db4d405f022a273a8f55584849e5232b4a276382cb7a71b73a62ca",
+      "objective_ids": []
+    }
+  ]
+}

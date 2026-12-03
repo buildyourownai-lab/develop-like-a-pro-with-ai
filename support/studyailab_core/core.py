@@ -117,10 +117,12 @@ class Bundle:
                 "Unsupported manifest schema")
         require(m.get("supported_engine_schema") == [1] and m.get("required_support_version") == VERSION,
                 "Unsupported support version")
-        for key in ("book_id", "edition_id", "content_revision"):
-            slug(m.get(key))
+        slug(m.get("book_id"))
+        if "edition_id" in m or "content_revision" in m:
+            for key in ("edition_id", "content_revision"):
+                slug(m.get(key))
         require(book is None or book == m["book_id"], "Book mismatch")
-        require(edition is None or edition == m["edition_id"], "Edition mismatch")
+        require(edition is None or edition == m.get("edition_id"), "Edition mismatch")
         policy = m.get("fingerprint_policy", {})
         require(policy.get("id") == "explicit-file-list-v1" and
                 policy.get("method") == "explicit-inspected-inputs" and
@@ -160,7 +162,7 @@ class Bundle:
             slug(chapter)
             name = "chapters/" + chapter + "/contract.json"
             c = parse_json(self.payload(name))
-            require(c.get("book_id") == m["book_id"] and c.get("edition_id") == m["edition_id"]
+            require(c.get("book_id") == m["book_id"] and c.get("edition_id") == m.get("edition_id")
                     and c.get("chapter_id") == chapter, "Contract identity mismatch")
             self.validate_contract(c)
             self.contracts[chapter] = c
@@ -263,7 +265,8 @@ def assemble_chunks(chunks, revision, expected_sha, total_bytes):
                 and envelope.get("content_revision") == revision and envelope.get("status") == "ok",
                 "Chunk envelope or revision mismatch")
         current_identity = tuple(envelope.get(k) for k in ("book_id", "edition_id", "bundle_sha256"))
-        require(all(isinstance(v, str) and v for v in current_identity), "Missing chunk identity")
+        require(all(isinstance(v, str) and v for v in (current_identity[0], current_identity[2]))
+                and (revision is None or isinstance(current_identity[1], str)), "Missing chunk identity")
         if identity is None:
             identity = current_identity
         require(identity == current_identity, "Mixed chunk identity")
@@ -324,8 +327,8 @@ def validate_observation(bundle, chapter, project, e, check_current=True):
     require(isinstance(e, dict), "Invalid evidence")
     for k in ("id", "objective_id"):
         slug(e.get(k))
-    require(e.get("book") == bundle.manifest["book_id"] and e.get("edition") == bundle.manifest["edition_id"]
-            and e.get("revision") == bundle.manifest["content_revision"]
+    require(e.get("book") == bundle.manifest["book_id"] and e.get("edition") == bundle.manifest.get("edition_id")
+            and e.get("revision") == bundle.manifest.get("content_revision")
             and e.get("contract_sha256") == bundle.contract_hash(chapter), "Evidence contract mismatch")
     objectives = {o["id"]: o for o in bundle.chapter(chapter)["objectives"]}
     require(e["objective_id"] in objectives, "Unknown evidence objective")
@@ -390,9 +393,12 @@ class Project:
         return state
 
     def evidence_path(self, bundle, chapter):
-        for v in (bundle.manifest["book_id"], bundle.manifest["edition_id"], chapter):
-            slug(v)
-        return ".studyailab/evidence/{}/{}/{}.json".format(bundle.manifest["book_id"], bundle.manifest["edition_id"], chapter)
+        return f".studyailab/evidence/{self.context_key(bundle)}/{slug(chapter)}.json"
+
+    def context_key(self, bundle):
+        book = slug(bundle.manifest["book_id"])
+        edition = bundle.manifest.get("edition_id")
+        return f"{book}/{slug(edition)}" if edition is not None else book
 
     def observations(self, bundle, chapter):
         name = self.evidence_path(bundle, chapter)
@@ -438,8 +444,10 @@ class Project:
                 state.setdefault("rebind_history", []).append({"previous_location_sha256": state["local_location_sha256"],
                                                               "at": datetime.now(timezone.utc).isoformat()})
                 state["local_location_sha256"] = binding(state["project_id"], self.root)
-            key = bundle.manifest["book_id"] + "/" + bundle.manifest["edition_id"]
-            state["contexts"][key] = {"chapter": chapter, "revision": bundle.manifest["content_revision"]}
+            context = {"chapter": chapter}
+            if "content_revision" in bundle.manifest:
+                context["revision"] = bundle.manifest["content_revision"]
+            state["contexts"][self.context_key(bundle)] = context
             self.atomic_write(".studyailab/project.json", state)
             self.atomic_write(self.evidence_path(bundle, chapter), latest + [entry])
         finally:

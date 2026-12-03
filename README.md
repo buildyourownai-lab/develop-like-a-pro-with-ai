@@ -1,5 +1,5 @@
 [![Projects](https://img.shields.io/badge/Projects-6-D1495B)](#최종-프로젝트)
-[![Chapters](https://img.shields.io/badge/Chapters-22%2F22-7357D8)](chapters/)
+[![Chapters](https://img.shields.io/badge/Chapters-20%2F20-7357D8)](chapters/)
 [![Prompts](https://img.shields.io/badge/Prompts-249-3A86FF)](chapters/)
 [![Verification](https://img.shields.io/badge/Verification-검증_자료-2A9D8F)](verification/)
 
@@ -8,12 +8,12 @@
 # 프로처럼 AI로 코딩 없이 개발하기 · 공식 실습 자료
 
 코딩 경험이 없어도 AI와 함께 아이디어를 기획하고, 직접 쓸 수 있는 서비스로 만드는 과정을 배웁니다.
-이 저장소는 책의 **6가지 프로젝트·22장 실습**에 연결된 요청문 원본, 비교·복구용 소스 코드, Study AI Lab MCP가 사용하는 학습 자료와 검증 기록을 제공합니다.
+이 저장소는 책의 **5부·20장 실습**에 연결된 요청문 원본, 비교·복구용 소스 코드, Study AI Lab MCP가 사용하는 학습 자료와 검증 기록을 제공합니다.
 
-영화 흥행 보고서에서 시작해 아파트 찾기, 주식 브리핑과 모바일 앱, YouTube 영상과 댓글 관리, AI 기능 구현으로 이어집니다.
+영화 흥행 보고서에서 시작해 아파트 찾기, 주식 브리핑과 웹 챗봇, 모바일 앱, YouTube 영상 제작으로 이어집니다.
 직접 만든 결과를 확인하고 오류를 고치며 개선하는 방법을 익힙니다.
 
-실습 전체가 무료인 것은 아닙니다. Claude Code를 사용할 수 있는 요금제와 별도로, 16장의 Kling 제작에는 유료 이용과 생성 크레딧이 필요합니다. 외부 API의 비용과 한도는 필요한 장에서 현재 조건을 확인합니다.
+실습 전체가 무료인 것은 아닙니다. Claude Code를 사용할 수 있는 요금제와 별도로, 19장의 영상 제작은 사용하는 서비스의 요금과 생성 한도에 따릅니다. 외부 API의 비용과 한도는 필요한 장에서 현재 조건을 확인합니다.
 
 ## 여기서 시작하세요
 
@@ -30,9 +30,9 @@ Study AI Lab에서는 두 책과 실습 공간, 완성한 결과물을 함께 �
 |---|---|
 | 준비편과 장별 실습 안내 | [Development Lab](https://www.studyailab.com/dev) |
 | MCP 연결 | [개발책 MCP 연결](https://www.studyailab.com/dev/tutor#connect) |
-| 판본이 고정된 로컬 지원 파일 안내 | [지원 파일](https://www.studyailab.com/dev/tutor#support-files) |
+| 로컬 지원 파일 안내 | [지원 파일](https://www.studyailab.com/dev/tutor#support-files) |
 | 요청문 다시 보기·복사, 설치 안내와 부록 | [자료실](https://www.studyailab.com/dev/resources) |
-| 완성 코드와 요청문 원본 | [장별 폴더](chapters/) |
+| 완성 코드와 요청문 원본 | [장별 자료와 Source](https://www.studyailab.com/dev/resources) |
 | 저자가 확인한 방법과 실행 결과 | [검증 자료](verification/) |
 
 MCP는 공개 자료를 읽습니다. 실제 프로젝트 확인·실행·진도 기록은 내 컴퓨터의 개발 AI와 [로컬 지원 도구](support/)가 맡으며, 경로·증거·키를 원격 MCP에 보내지 않습니다. 지원 도구의 명령 옵션은 AI가 처리하므로 독자가 외울 필요가 없습니다. 현재 연결·첫 행동을 실제 확인한 환경은 Codex CLI입니다. Claude Desktop Code 탭·Windows·각 장 전체 재현은 아직 새 통합 경로의 검증 완료로 안내하지 않습니다.
